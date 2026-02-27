@@ -10,8 +10,8 @@
 
 I'm a computer science student with experience in:
 
-- Logic programming (Prolog)
-- Object-oriented programming (C++)
+- Logic programming
+- Object-oriented programming
 - Web development (TypeScript, JavaScript)
 - System design & prototyping
 - Agile teamwork & sprint-based development
@@ -23,8 +23,6 @@ I enjoy breaking down complex problems, debugging tricky logic errors, and desig
 ## 🛠️ Technical Skills
 
 ### Languages
-- Prolog
-- C++
 - TypeScript
 - JavaScript
 - SQL
